@@ -1,23 +1,18 @@
-# Nulsel — Scrolling Website
+# Nulsel
 
-Nulsel is a static, single-page web design featuring a layered night-sky landscape. As the visitor scrolls, the artwork and title move at different rates to create a parallax-style effect, followed by a text section.
+A single page built around scrolling. As you scroll, the night-sky artwork and the title move at different speeds.
 
-## Features
+## What it does
 
-- Layered scene artwork featuring stars, a moon, mountains, a river, and a boat.
-- Scroll-driven movement for the scene layers, title resizing and hiding, and a background gradient transition.
-- Responsive header navigation with a toggleable slide-in menu on tablet and smaller viewports; the menu toggle exposes its expanded state to assistive technology.
-- Responsive layout and spacing rules for desktop, tablet, mobile, and short landscape screens.
+- A layered scene of stars, a moon, mountains, a river and a boat. Each layer moves by a different amount as you scroll, which gives the parallax effect.
+- The title grows with the scroll, then fixes in place and disappears past a point, while the background changes into a different gradient.
+- A navigation bar that collapses into a slide-in menu on tablet and phone. The menu reports whether it is open, so screen readers follow it.
+- Layout rules for desktop, tablet, phone and short landscape screens.
 
-## Technologies and assets
+## Built with
 
-- HTML (`index.htm`), CSS (`style.css`), and browser JavaScript (`script.js`); no framework or package/build configuration is present.
-- Seven local PNG scene images in `image/`.
+HTML, CSS and browser JavaScript, with seven PNG layers in `image/`. No framework and no build step.
 
-## Run locally
+## How to run it
 
-Open `index.htm` in a web browser. The page references its stylesheet, script, and images through relative paths, so keep the files and `image/` directory together. No dependency installation or build step is indicated by the project files.
-
-## Notes
-
-The visible body copy is Lorem Ipsum placeholder text. The navigation currently consists of placeholder links and does not provide working destination pages or product functionality. No backend, external service, or additional run instructions are included in the repository.
+Open `index.htm` in a browser, or serve the folder with `python3 -m http.server 8000` if you want to open it from a phone.
